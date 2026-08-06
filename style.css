@@ -303,7 +303,7 @@ img, video {
 .hero-images {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    height: 520px;
+    height: 560px;
     background: var(--soft-cloud);
 }
 
@@ -317,13 +317,25 @@ img, video {
 .hero-img-right img {
     width: 100%;
     height: 100%;
-    object-fit: contain;
-    object-position: center top;
+    object-fit: cover;
+}
+
+.hero-img-left img {
+    object-position: center 30%;
+}
+
+.hero-img-right img {
+    object-position: center 15%;
 }
 
 .hero-campaign-overlay {
-    background: var(--ink);
-    padding: 48px 0;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(to top, rgba(17,17,17,0.92) 0%, rgba(17,17,17,0.6) 50%, transparent 100%);
+    padding: 80px 0 40px;
+    z-index: 10;
 }
 
 .hero-campaign-overlay .container {
@@ -733,7 +745,7 @@ img, video {
 
     .hero-images {
         grid-template-columns: 1fr;
-        height: 400px;
+        height: 480px;
     }
 
     .hero-img-left {
@@ -741,6 +753,8 @@ img, video {
     }
 
     .hero-campaign-overlay {
+        position: relative;
+        background: var(--ink);
         padding: 32px 0;
     }
 
