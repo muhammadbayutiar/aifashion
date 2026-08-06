@@ -213,39 +213,6 @@ img, video {
 }
 
 /* ========================================
-   UTILITY BAR (soft-cloud, 36px)
-   ======================================== */
-
-.utility-bar {
-    background: var(--soft-cloud);
-    height: 36px;
-}
-
-.utility-inner {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    height: 36px;
-}
-
-.utility-links {
-    display: flex;
-    gap: 18px;
-    margin-left: auto;
-}
-
-.utility-links a {
-    font-size: 12px;
-    font-weight: 500;
-    color: var(--ink);
-    transition: opacity 0.15s;
-}
-
-.utility-links a:hover {
-    opacity: 0.6;
-}
-
-/* ========================================
    PRIMARY NAV (canvas, 56px)
    ======================================== */
 
@@ -757,10 +724,6 @@ img, video {
 @media (max-width: 768px) {
     .container {
         padding: 0 20px;
-    }
-
-    .utility-links {
-        display: none;
     }
 
     .nav-center {
