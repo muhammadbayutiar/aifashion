@@ -5,15 +5,13 @@ document.addEventListener('DOMContentLoaded', () => {
             e.preventDefault();
             const target = document.querySelector(this.getAttribute('href'));
             if (target) {
-                target.scrollIntoView({
-                    behavior: 'smooth'
-                });
+                target.scrollIntoView({ behavior: 'smooth' });
             }
         });
     });
 
     // Portfolio Video Hover Play
-    document.querySelectorAll('.portfolio-item.video').forEach(item => {
+    document.querySelectorAll('.portfolio-video').forEach(item => {
         const video = item.querySelector('video');
         const playBtn = item.querySelector('.play-btn');
 
