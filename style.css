@@ -303,7 +303,7 @@ img, video {
 .hero-images {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    height: 560px;
+    height: 680px;
     background: var(--soft-cloud);
 }
 
@@ -321,11 +321,11 @@ img, video {
 }
 
 .hero-img-left img {
-    object-position: center 30%;
+    object-position: center 25%;
 }
 
 .hero-img-right img {
-    object-position: center 15%;
+    object-position: center 20%;
 }
 
 .hero-campaign-overlay {
@@ -745,7 +745,7 @@ img, video {
 
     .hero-images {
         grid-template-columns: 1fr;
-        height: 480px;
+        height: 500px;
     }
 
     .hero-img-left {
