@@ -35,15 +35,18 @@ a {
 .btn-primary {
     background-color: var(--primary);
     color: white;
-    padding: 12px 24px;
+    padding: 14px 28px;
     border-radius: 8px;
-    font-weight: 500;
-    transition: background 0.3s;
+    font-weight: 600;
+    transition: all 0.3s;
     display: inline-block;
+    box-shadow: 0 4px 14px rgba(255, 127, 80, 0.3);
 }
 
 .btn-primary:hover {
     background-color: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 127, 80, 0.4);
 }
 
 .btn-secondary {
@@ -119,28 +122,78 @@ a {
 
 /* Hero */
 .hero {
-    padding: 80px 0;
+    padding: 80px 0 60px;
     text-align: center;
 }
 
-.hero-content h1 {
-    font-size: 56px;
-    line-height: 1.1;
-    font-weight: 700;
+.hero-badge {
+    display: inline-block;
+    background: var(--bg-alt);
+    color: var(--text-light);
+    padding: 8px 20px;
+    border-radius: 24px;
+    font-size: 14px;
+    font-weight: 500;
     margin-bottom: 24px;
-    max-width: 800px;
-    margin: 0 auto;
+    border: 1px solid var(--border);
+}
+
+.hero-content h1 {
+    font-size: 52px;
+    line-height: 1.15;
+    font-weight: 700;
+    margin-bottom: 20px;
+    max-width: 750px;
+    margin-left: auto;
+    margin-right: auto;
+    letter-spacing: -1px;
 }
 
 .hero-content h1 span {
     color: var(--primary);
 }
 
-.hero-content p {
+.hero-desc {
     font-size: 18px;
     color: var(--text-light);
-    max-width: 600px;
+    max-width: 620px;
     margin: 0 auto 32px;
+    line-height: 1.7;
+}
+
+.hero-stats {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    margin-bottom: 36px;
+    flex-wrap: wrap;
+}
+
+.stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.stat strong {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.stat span {
+    font-size: 13px;
+    color: var(--text-light);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.stat-divider {
+    width: 1px;
+    height: 32px;
+    background: var(--border);
 }
 
 .hero-cta {
@@ -154,7 +207,7 @@ a {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 32px;
+    gap: 24px;
     flex-wrap: wrap;
 }
 
@@ -163,9 +216,14 @@ a {
     border-radius: 16px;
     overflow: hidden;
     box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
-    width: 300px;
-    height: 400px;
+    width: 280px;
+    height: 380px;
     background: #eee;
+    transition: transform 0.3s;
+}
+
+.showcase-card:hover {
+    transform: translateY(-5px);
 }
 
 .showcase-card img {
@@ -179,17 +237,39 @@ a {
     top: 16px;
     left: 16px;
     background: white;
-    padding: 6px 12px;
+    padding: 6px 14px;
     border-radius: 20px;
     font-size: 12px;
     font-weight: 600;
     z-index: 10;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.badge-ai {
+    background: var(--primary);
+    color: white;
 }
 
 .showcase-arrow {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.arrow-icon {
     font-size: 32px;
     color: var(--primary);
     font-weight: bold;
+    line-height: 1;
+}
+
+.arrow-text {
+    font-size: 11px;
+    color: var(--text-light);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
 }
 
 /* Sections */
