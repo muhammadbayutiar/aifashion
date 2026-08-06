@@ -6,176 +6,208 @@
     <title>Fashion AI Studio | Jasa AI Model Fashion</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <nav class="navbar">
-        <div class="container nav-inner">
-            <a href="#" class="logo">AI<span>FASHION</span></a>
-            <div class="nav-links">
-                <a href="#layanan">Layanan</a>
-                <a href="#portofolio">Portofolio</a>
-                <a href="#tentang">Keunggulan</a>
-                <a href="#harga">Harga</a>
+    <!-- Utility Bar -->
+    <div class="utility-bar">
+        <div class="container utility-inner">
+            <span></span>
+            <div class="utility-links">
+                <a href="#">Layanan</a>
+                <a href="#">Portofolio</a>
+                <a href="#">Harga</a>
+                <a href="https://wa.me/6289699412320">Hubungi</a>
             </div>
-            <a href="https://wa.me/6289699412320" class="pill-btn pill-btn-primary">Hubungi</a>
+        </div>
+    </div>
+
+    <!-- Primary Nav -->
+    <nav class="primary-nav">
+        <div class="container nav-inner">
+            <a href="#" class="nav-logo">AIFASHION</a>
+            <div class="nav-center">
+                <a href="#layanan" class="nav-link">Layanan</a>
+                <a href="#portofolio" class="nav-link">Portofolio</a>
+                <a href="#tentang" class="nav-link">Keunggulan</a>
+                <a href="#harga" class="nav-link">Harga</a>
+            </div>
+            <div class="nav-right">
+                <a href="https://wa.me/6289699412320" class="pill-btn pill-btn-primary">Hubungi</a>
+            </div>
         </div>
     </nav>
 
-    <header class="hero">
-        <div class="hero-showcase">
-            <div class="showcase-item">
-                <div class="showcase-label">Foto Produk</div>
+    <!-- Hero Campaign -->
+    <section class="hero-campaign">
+        <div class="hero-images">
+            <div class="hero-img-left">
                 <img src="assets/images/product-original.png" alt="Produk Asli">
             </div>
-            <div class="showcase-item">
-                <div class="showcase-label showcase-label-ai">Hasil AI Model</div>
+            <div class="hero-img-right">
                 <img src="assets/images/product-ai-model.png" alt="Hasil AI Model">
             </div>
         </div>
-        <div class="hero-overlay">
+        <div class="hero-campaign-overlay">
             <div class="container">
-                <div class="hero-tag">AI Fashion Studio</div>
-                <h1 class="hero-headline">KIRIM PRODUK,<br>KAMI HASILKAN<br>MODELNYA.</h1>
-                <p class="hero-sub">Tanpa sewa model. Tanpa foto studio. Tanpa editing ribet.<br>Cukup kirim foto produk, konten siap jual dalam 24 jam.</p>
-                <div class="hero-actions">
-                    <a href="https://wa.me/6289699412320" class="pill-btn pill-btn-primary pill-btn-lg">Chat WhatsApp</a>
-                    <a href="#portofolio" class="pill-btn pill-btn-secondary pill-btn-lg">Lihat Portofolio</a>
-                </div>
-                <div class="hero-stats">
-                    <div class="stat-item">
-                        <span class="stat-num">Rp 1.000</span>
-                        <span class="stat-label">per foto</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="stat-num">Rp 3.000</span>
-                        <span class="stat-label">video 10 detik</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="stat-num">24 JAM</span>
-                        <span class="stat-label">waktu pengerjaan</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <section id="layanan" class="section">
-        <div class="container">
-            <div class="section-header">
-                <h2>LAYANAN</h2>
-            </div>
-            <div class="service-grid">
-                <div class="service-card">
-                    <div class="service-num">01</div>
-                    <h3>AI Fashion Photography</h3>
-                    <p>Foto model profesional dengan pose, pencahayaan, dan background sempurna. Detail kain dan tekstur terlihat nyata.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-num">02</div>
-                    <h3>AI Video Production</h3>
-                    <p>Video promosi fashion dengan model AI bergerak natural. Cocok untuk Reels, TikTok, dan iklan digital.</p>
+                <h1 class="display-headline">KIRIM PRODUK,<br>KAMI HASILKAN<br>MODELNYA.</h1>
+                <p class="hero-campaign-sub">Tanpa sewa model. Tanpa foto studio. Tanpa editing ribet.</p>
+                <div class="hero-campaign-actions">
+                    <a href="https://wa.me/6289699412320" class="pill-btn pill-btn-white pill-btn-lg">Chat WhatsApp</a>
+                    <a href="#portofolio" class="pill-btn pill-btn-ghost pill-btn-lg">Lihat Portofolio</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="portofolio" class="section section-dark">
+    <!-- Layanan -->
+    <section id="layanan" class="section-block">
         <div class="container">
-            <div class="section-header">
-                <h2>PORTOFOLIO</h2>
+            <div class="section-row">
+                <h2 class="heading-xl">LAYANAN KAMI</h2>
             </div>
+        </div>
+        <div class="divider"></div>
+        <div class="container">
+            <div class="service-row">
+                <div class="service-item">
+                    <span class="service-num">01</span>
+                    <h3 class="heading-lg">AI Fashion Photography</h3>
+                    <p class="body-md">Foto model profesional dengan pose, pencahayaan, dan background sempurna. Detail kain dan tekstur terlihat nyata.</p>
+                </div>
+                <div class="service-divider"></div>
+                <div class="service-item">
+                    <span class="service-num">02</span>
+                    <h3 class="heading-lg">AI Video Production</h3>
+                    <p class="body-md">Video promosi fashion dengan model AI bergerak natural. Cocok untuk Reels, TikTok, dan iklan digital.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portofolio -->
+    <section id="portofolio" class="section-block section-bg">
+        <div class="container">
+            <div class="section-row">
+                <h2 class="heading-xl">PORTOFOLIO</h2>
+            </div>
+        </div>
+        <div class="container">
             <div class="portfolio-grid">
-                <div class="portfolio-item">
-                    <img src="assets/images/portofolio-foto-1.png" alt="Portofolio Foto 1">
-                    <div class="portfolio-tag">AI Photo</div>
+                <div class="portfolio-card">
+                    <div class="portfolio-img">
+                        <img src="assets/images/portofolio-foto-1.png" alt="Portofolio Foto 1">
+                        <span class="badge-outline">AI Photo</span>
+                    </div>
                 </div>
-                <div class="portfolio-item portfolio-video">
-                    <video src="assets/video/portofolio-video-1.mp4" muted loop playsinline></video>
-                    <div class="play-btn">&#9654;</div>
-                    <div class="portfolio-tag">AI Video</div>
+                <div class="portfolio-card">
+                    <div class="portfolio-img portfolio-video" data-video="assets/video/portofolio-video-1.mp4">
+                        <video muted loop playsinline></video>
+                        <div class="play-circle">&#9654;</div>
+                        <span class="badge-outline">AI Video</span>
+                    </div>
                 </div>
-                <div class="portfolio-item">
-                    <img src="assets/images/portofolio-foto-2.png" alt="Portofolio Foto 2">
-                    <div class="portfolio-tag">AI Photo</div>
+                <div class="portfolio-card">
+                    <div class="portfolio-img">
+                        <img src="assets/images/portofolio-foto-2.png" alt="Portofolio Foto 2">
+                        <span class="badge-outline">AI Photo</span>
+                    </div>
                 </div>
-                <div class="portfolio-item portfolio-video">
-                    <video src="assets/video/portofolio-video-2.mp4" muted loop playsinline></video>
-                    <div class="play-btn">&#9654;</div>
-                    <div class="portfolio-tag">AI Video</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="tentang" class="section">
-        <div class="container">
-            <div class="section-header">
-                <h2>KEUNGGULAN</h2>
-            </div>
-            <div class="about-grid">
-                <div class="about-card">
-                    <div class="about-num">01</div>
-                    <h3>Realistis</h3>
-                    <p>Detail kain, tekstur, dan jahitan terlihat sangat nyata di setiap gambar.</p>
-                </div>
-                <div class="about-card">
-                    <div class="about-num">02</div>
-                    <h3>Cepat</h3>
-                    <p>24-48 jam untuk hasil konten berkualitas tinggi.</p>
-                </div>
-                <div class="about-card">
-                    <div class="about-num">03</div>
-                    <h3>Hemat</h3>
-                    <p>Hingga 80% lebih hemat dibandingkan sesi foto model tradisional.</p>
+                <div class="portfolio-card">
+                    <div class="portfolio-img portfolio-video" data-video="assets/video/portofolio-video-2.mp4">
+                        <video muted loop playsinline></video>
+                        <div class="play-circle">&#9654;</div>
+                        <span class="badge-outline">AI Video</span>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="section section-soft">
+    <!-- Keunggulan -->
+    <section id="tentang" class="section-block">
         <div class="container">
-            <div class="testimonial-block">
-                <blockquote>"Kualitasnya luar biasa. Produk saya terlihat sangat premium dengan AI model ini. Hemat waktu dan biaya."</blockquote>
-                <cite>Rina, Owner Brand Baju Lokal</cite>
+            <div class="section-row">
+                <h2 class="heading-xl">KEUNGGULAN</h2>
+            </div>
+        </div>
+        <div class="divider"></div>
+        <div class="container">
+            <div class="benefit-row">
+                <div class="benefit-item">
+                    <span class="benefit-num">01</span>
+                    <h3 class="heading-lg">Realistis</h3>
+                    <p class="body-md">Detail kain, tekstur, dan jahitan terlihat sangat nyata di setiap gambar.</p>
+                </div>
+                <div class="benefit-divider"></div>
+                <div class="benefit-item">
+                    <span class="benefit-num">02</span>
+                    <h3 class="heading-lg">Cepat</h3>
+                    <p class="body-md">24-48 jam untuk hasil konten berkualitas tinggi.</p>
+                </div>
+                <div class="benefit-divider"></div>
+                <div class="benefit-item">
+                    <span class="benefit-num">03</span>
+                    <h3 class="heading-lg">Hemat</h3>
+                    <p class="body-md">Hingga 80% lebih hemat dibandingkan sesi foto model tradisional.</p>
+                </div>
             </div>
         </div>
     </section>
 
-    <section id="harga" class="section">
+    <!-- Testimonial -->
+    <section class="section-block section-bg">
         <div class="container">
-            <div class="section-header">
-                <h2>HARGA</h2>
+            <div class="testimonial-row">
+                <blockquote class="testimonial-quote">"Kualitasnya luar biasa. Produk saya terlihat sangat premium dengan AI model ini. Hemat waktu dan biaya."</blockquote>
+                <cite class="testimonial-cite">Rina, Owner Brand Baju Lokal</cite>
             </div>
-            <div class="pricing-grid">
-                <div class="price-card">
-                    <div class="price-label">Foto AI Model</div>
-                    <div class="price-amount">Rp 1.000</div>
-                    <div class="price-unit">per foto</div>
+        </div>
+    </section>
+
+    <!-- Harga -->
+    <section id="harga" class="section-block">
+        <div class="container">
+            <div class="section-row">
+                <h2 class="heading-xl">HARGA</h2>
+            </div>
+        </div>
+        <div class="divider"></div>
+        <div class="container">
+            <div class="pricing-row">
+                <div class="price-item">
+                    <span class="price-label caption-md">Foto AI Model</span>
+                    <div class="price-amount heading-xl">Rp 1.000</div>
+                    <span class="price-unit caption-md">per foto</span>
+                    <div class="divider-sm"></div>
                     <ul class="price-list">
-                        <li>Resolusi Tinggi</li>
-                        <li>Hasil Natural</li>
+                        <li class="body-md">Resolusi Tinggi</li>
+                        <li class="body-md">Hasil Natural</li>
                     </ul>
                     <a href="https://wa.me/6289699412320" class="pill-btn pill-btn-outline">Pesan</a>
                 </div>
-                <div class="price-card price-card-active">
-                    <div class="price-label">Video 10 Detik</div>
-                    <div class="price-amount">Rp 3.000</div>
-                    <div class="price-unit">per video</div>
+                <div class="price-divider"></div>
+                <div class="price-item">
+                    <span class="price-label caption-md">Video 10 Detik</span>
+                    <div class="price-amount heading-xl">Rp 3.000</div>
+                    <span class="price-unit caption-md">per video</span>
+                    <div class="divider-sm"></div>
                     <ul class="price-list">
-                        <li>Motion AI Natural</li>
-                        <li>Cocok untuk Reels</li>
+                        <li class="body-md">Motion AI Natural</li>
+                        <li class="body-md">Cocok untuk Reels</li>
                     </ul>
                     <a href="https://wa.me/6289699412320" class="pill-btn pill-btn-primary">Pesan</a>
                 </div>
-                <div class="price-card">
-                    <div class="price-label">Video 15 Detik</div>
-                    <div class="price-amount">Rp 5.000</div>
-                    <div class="price-unit">per video</div>
+                <div class="price-divider"></div>
+                <div class="price-item">
+                    <span class="price-label caption-md">Video 15 Detik</span>
+                    <div class="price-amount heading-xl">Rp 5.000</div>
+                    <span class="price-unit caption-md">per video</span>
+                    <div class="divider-sm"></div>
                     <ul class="price-list">
-                        <li>Durasi Lebih Panjang</li>
-                        <li>Gerakan Lebih Detail</li>
+                        <li class="body-md">Durasi Lebih Panjang</li>
+                        <li class="body-md">Gerakan Lebih Detail</li>
                     </ul>
                     <a href="https://wa.me/6289699412320" class="pill-btn pill-btn-outline">Pesan</a>
                 </div>
@@ -183,20 +215,47 @@
         </div>
     </section>
 
-    <section id="kontak" class="section section-dark">
+    <!-- CTA -->
+    <section class="section-block section-ink">
         <div class="container">
-            <div class="cta-block">
-                <h2 class="cta-headline">SIAP MULAI?</h2>
-                <p class="cta-sub">Chat sekarang, konten fashion Anda jadi dalam 24 jam.</p>
-                <a href="https://wa.me/6289699412320" class="pill-btn pill-btn-primary pill-btn-lg">089699412320</a>
+            <div class="cta-row">
+                <h2 class="display-headline display-sm">SIAP MULAI?</h2>
+                <p class="body-lg cta-sub">Chat sekarang, konten fashion Anda jadi dalam 24 jam.</p>
+                <a href="https://wa.me/6289699412320" class="pill-btn pill-btn-white pill-btn-lg">089699412320</a>
             </div>
         </div>
     </section>
 
-    <footer class="footer">
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="divider"></div>
         <div class="container footer-inner">
-            <div class="footer-logo">AI<span>FASHION</span></div>
-            <p>&copy; 2026 AI Fashion Studio</p>
+            <div class="footer-cols">
+                <div class="footer-col">
+                    <h4 class="body-strong">Layanan</h4>
+                    <a href="#" class="caption-md">AI Photography</a>
+                    <a href="#" class="caption-md">AI Video</a>
+                    <a href="#" class="caption-md">Konsultasi</a>
+                </div>
+                <div class="footer-col">
+                    <h4 class="body-strong">Portofolio</h4>
+                    <a href="#" class="caption-md">Foto Hasil AI</a>
+                    <a href="#" class="caption-md">Video Hasil AI</a>
+                </div>
+                <div class="footer-col">
+                    <h4 class="body-strong">Kontak</h4>
+                    <a href="https://wa.me/6289699412320" class="caption-md">WhatsApp</a>
+                    <a href="#" class="caption-md">Instagram</a>
+                </div>
+                <div class="footer-col">
+                    <h4 class="body-strong">Informasi</h4>
+                    <a href="#" class="caption-md">Syarat & Ketentuan</a>
+                    <a href="#" class="caption-md">Kebijakan Privasi</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span class="utility-xs">&copy; 2026 AI Fashion Studio. All rights reserved.</span>
+            </div>
         </div>
     </footer>
 
