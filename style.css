@@ -358,9 +358,9 @@ h2 {
 /* Pricing */
 .pricing-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 32px;
-    align-items: center;
+    align-items: start;
 }
 
 .price-card {
@@ -403,7 +403,14 @@ h2 {
 .price {
     font-size: 48px;
     font-weight: 700;
+    margin-bottom: 8px;
+    color: var(--primary);
+}
+
+.price-card p {
+    color: var(--text-light);
     margin-bottom: 32px;
+    font-size: 14px;
 }
 
 .price-card ul {
