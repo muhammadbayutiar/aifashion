@@ -246,15 +246,17 @@ h2 {
 /* Portfolio */
 .portfolio-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(2, 1fr);
     gap: 24px;
+    max-width: 900px;
+    margin: 0 auto;
 }
 
 .portfolio-item {
     position: relative;
     border-radius: 12px;
     overflow: hidden;
-    height: 400px;
+    aspect-ratio: 3/4;
     cursor: pointer;
     box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
 }
