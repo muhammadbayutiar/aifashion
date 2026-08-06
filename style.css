@@ -259,14 +259,16 @@ h2 {
     box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
 }
 
-.portfolio-item img {
+.portfolio-item img,
+.portfolio-item video {
     width: 100%;
     height: 100%;
     object-fit: cover;
     transition: transform 0.5s;
 }
 
-.portfolio-item:hover img {
+.portfolio-item:hover img,
+.portfolio-item:hover video {
     transform: scale(1.05);
 }
 
