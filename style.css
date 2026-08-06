@@ -165,8 +165,9 @@ img, video {
 }
 
 .pill-btn:active {
-    transform: scale(0.97);
-    opacity: 0.8;
+    transform: scale(0.95);
+    opacity: 0.7;
+    transition: all 0.1s;
 }
 
 .pill-btn-primary {
@@ -257,7 +258,8 @@ img, video {
     transition: border-color 0.15s;
 }
 
-.nav-link:hover {
+.nav-link:hover,
+.nav-link.active {
     border-bottom-color: var(--ink);
 }
 
@@ -396,6 +398,11 @@ img, video {
 
 .service-item {
     padding: 0 var(--sp-xxl);
+    transition: background 0.2s;
+}
+
+.service-item:hover {
+    background: var(--soft-cloud);
 }
 
 .service-item:first-child {
@@ -408,15 +415,6 @@ img, video {
 
 .service-divider {
     background: var(--hairline);
-}
-
-.service-num {
-    display: block;
-    font-size: 12px;
-    font-weight: 600;
-    color: var(--stone);
-    letter-spacing: 1px;
-    margin-bottom: var(--sp-lg);
 }
 
 .service-item .heading-lg {
@@ -520,45 +518,12 @@ img, video {
     background: var(--hairline);
 }
 
-.benefit-num {
-    display: block;
-    font-size: 12px;
-    font-weight: 600;
-    color: var(--stone);
-    letter-spacing: 1px;
-    margin-bottom: var(--sp-lg);
-}
-
 .benefit-item .heading-lg {
     margin-bottom: var(--sp-md);
 }
 
 .benefit-item .body-md {
     color: var(--charcoal);
-}
-
-/* ========================================
-   TESTIMONIAL
-   ======================================== */
-
-.testimonial-row {
-    max-width: 800px;
-}
-
-.testimonial-quote {
-    font-size: 24px;
-    font-weight: 500;
-    line-height: 1.4;
-    letter-spacing: -0.3px;
-    margin-bottom: var(--sp-lg);
-    color: var(--ink);
-}
-
-.testimonial-cite {
-    font-size: 14px;
-    font-weight: 500;
-    color: var(--mute);
-    font-style: normal;
 }
 
 /* ========================================
@@ -686,6 +651,21 @@ img, video {
 
 .footer-bottom .utility-xs {
     color: var(--mute);
+}
+
+/* ========================================
+   SCROLL REVEAL
+   ======================================== */
+
+[data-reveal] {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+[data-reveal].revealed {
+    opacity: 1;
+    transform: translateY(0);
 }
 
 /* ========================================
