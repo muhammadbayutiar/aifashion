@@ -276,6 +276,80 @@ img, video {
     border-radius: var(--rounded-lg);
 }
 
+.nav-hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 40px;
+    height: 40px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+}
+
+.nav-hamburger span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background: var(--ink);
+    transition: transform 0.3s, opacity 0.3s;
+}
+
+.nav-hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+}
+
+.nav-hamburger.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.nav-hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* Mobile Menu */
+.mobile-menu {
+    display: none;
+    position: fixed;
+    top: 56px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: var(--canvas);
+    z-index: 99;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s, visibility 0.3s;
+}
+
+.mobile-menu.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.mobile-menu-inner {
+    padding: 32px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.mobile-link {
+    display: block;
+    padding: 16px 0;
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--ink);
+    border-bottom: 1px solid var(--hairline-soft);
+    transition: color 0.15s;
+}
+
+.mobile-link:hover {
+    color: var(--mute);
+}
+
 /* ========================================
    DIVIDERS
    ======================================== */
@@ -659,13 +733,93 @@ img, video {
 
 [data-reveal] {
     opacity: 0;
-    transform: translateY(20px);
+    transform: translateY(24px);
     transition: opacity 0.5s ease, transform 0.5s ease;
 }
 
 [data-reveal].revealed {
     opacity: 1;
     transform: translateY(0);
+}
+
+/* ========================================
+   CTA ANIMATION
+   ======================================== */
+
+.cta-section .display-headline,
+.cta-section .cta-sub,
+.cta-section .pill-btn {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.cta-section.cta-visible .display-headline {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: 0s;
+}
+
+.cta-section.cta-visible .cta-sub {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: 0.1s;
+}
+
+.cta-section.cta-visible .pill-btn {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: 0.2s;
+}
+
+/* ========================================
+   HOVER TRANSITIONS
+   ======================================== */
+
+.pill-btn-primary:hover {
+    opacity: 0.85;
+    transition: opacity 0.15s;
+}
+
+.pill-btn-white:hover {
+    opacity: 0.9;
+    transition: opacity 0.15s;
+}
+
+.service-item {
+    padding: var(--sp-xxl);
+    transition: background 0.2s;
+    border-radius: 0;
+}
+
+.service-item:hover {
+    background: var(--soft-cloud);
+}
+
+.benefit-item {
+    padding: var(--sp-xxl);
+    transition: background 0.2s;
+}
+
+.benefit-item:hover {
+    background: var(--soft-cloud);
+}
+
+.price-item {
+    padding: var(--sp-xxl);
+    transition: background 0.2s;
+}
+
+.price-item:hover {
+    background: var(--soft-cloud);
+}
+
+.portfolio-card {
+    transition: transform 0.3s;
+}
+
+.portfolio-card:hover {
+    z-index: 2;
 }
 
 /* ========================================
@@ -729,6 +883,14 @@ img, video {
 
     .nav-center {
         display: none;
+    }
+
+    .nav-hamburger {
+        display: flex;
+    }
+
+    .mobile-menu {
+        display: block;
     }
 
     .hero-images {
