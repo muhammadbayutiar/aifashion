@@ -401,7 +401,7 @@ img, video {
 }
 
 .hero-img-right img {
-    object-position: center 45%;
+    object-position: center 30%;
 }
 
 .hero-campaign-overlay {
@@ -893,9 +893,10 @@ img, video {
         display: block;
     }
 
+    /* Hero */
     .hero-images {
         grid-template-columns: 1fr;
-        height: 500px;
+        height: 420px;
     }
 
     .hero-img-left {
@@ -909,17 +910,36 @@ img, video {
     }
 
     .display-headline {
-        font-size: 48px;
+        font-size: 42px;
     }
 
     .display-sm {
-        font-size: 40px;
+        font-size: 36px;
+    }
+
+    .hero-campaign-sub {
+        font-size: 14px;
     }
 
     .hero-campaign-actions {
         flex-direction: column;
     }
 
+    .hero-campaign-actions .pill-btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    /* Sections */
+    .section-block {
+        padding: 40px 0;
+    }
+
+    .section-row {
+        margin-bottom: 32px;
+    }
+
+    /* Services */
     .service-row {
         grid-template-columns: 1fr;
         gap: 0;
@@ -934,8 +954,127 @@ img, video {
         border-bottom: 1px solid var(--hairline);
     }
 
+    .service-item:first-child {
+        padding-left: 0;
+    }
+
     .service-item:last-child {
         border-bottom: none;
+        padding-right: 0;
+    }
+
+    /* Portfolio */
+    .portfolio-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 4px;
+    }
+
+    .portfolio-img {
+        aspect-ratio: 1/1;
+    }
+
+    .badge-outline {
+        font-size: 10px;
+        padding: 3px 8px;
+    }
+
+    .play-circle {
+        width: 44px;
+        height: 44px;
+        font-size: 12px;
+    }
+
+    /* Benefits */
+    .benefit-item {
+        padding: var(--sp-xl) 0;
+        border-bottom: 1px solid var(--hairline);
+    }
+
+    .benefit-item:first-child {
+        padding-left: 0;
+    }
+
+    .benefit-item:last-child {
+        border-bottom: none;
+        padding-right: 0;
+    }
+
+    .benefit-item .heading-lg {
+        font-size: 20px;
+    }
+
+    /* Pricing */
+    .pricing-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .price-item {
+        padding: var(--sp-xl) 0;
+        border-bottom: 1px solid var(--hairline);
+    }
+
+    .price-item:first-child {
+        padding-left: 0;
+    }
+
+    .price-item:last-child {
+        border-bottom: none;
+        padding-right: 0;
+    }
+
+    .price-amount {
+        font-size: 28px;
+    }
+
+    .price-item .pill-btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    /* CTA */
+    .cta-section {
+        padding: 48px 0;
+    }
+
+    .cta-section .display-headline {
+        font-size: 36px;
+    }
+
+    .cta-section .pill-btn {
+        width: 100%;
+    }
+
+    /* Footer */
+    .footer-cols {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--sp-xl) var(--sp-lg);
+    }
+
+    .footer-col h4 {
+        font-size: 14px;
+    }
+
+    .footer-col a {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 16px;
+    }
+
+    .display-headline {
+        font-size: 36px;
+    }
+
+    .display-sm {
+        font-size: 30px;
+    }
+
+    .hero-images {
+        height: 360px;
     }
 
     .portfolio-grid {
