@@ -885,6 +885,10 @@ img, video {
         display: none;
     }
 
+    .nav-right .pill-btn {
+        display: none;
+    }
+
     .nav-hamburger {
         display: flex;
     }
@@ -896,7 +900,7 @@ img, video {
     /* Hero */
     .hero-images {
         grid-template-columns: 1fr;
-        height: 420px;
+        height: 380px;
     }
 
     .hero-img-left {
@@ -906,23 +910,26 @@ img, video {
     .hero-campaign-overlay {
         position: relative;
         background: var(--ink);
-        padding: 32px 0;
+        padding: 24px 0 32px;
     }
 
     .display-headline {
-        font-size: 42px;
+        font-size: 36px;
+        line-height: 1;
     }
 
     .display-sm {
-        font-size: 36px;
+        font-size: 32px;
     }
 
     .hero-campaign-sub {
         font-size: 14px;
+        margin-bottom: 20px;
     }
 
     .hero-campaign-actions {
         flex-direction: column;
+        gap: 10px;
     }
 
     .hero-campaign-actions .pill-btn {
@@ -936,7 +943,11 @@ img, video {
     }
 
     .section-row {
-        margin-bottom: 32px;
+        margin-bottom: 24px;
+    }
+
+    .heading-xl {
+        font-size: 24px;
     }
 
     /* Services */
@@ -950,7 +961,7 @@ img, video {
     }
 
     .service-item {
-        padding: var(--sp-xl) 0;
+        padding: var(--sp-lg) 0;
         border-bottom: 1px solid var(--hairline);
     }
 
@@ -961,6 +972,14 @@ img, video {
     .service-item:last-child {
         border-bottom: none;
         padding-right: 0;
+    }
+
+    .heading-lg {
+        font-size: 18px;
+    }
+
+    .body-md {
+        font-size: 14px;
     }
 
     /* Portfolio */
@@ -974,19 +993,21 @@ img, video {
     }
 
     .badge-outline {
-        font-size: 10px;
-        padding: 3px 8px;
+        font-size: 9px;
+        padding: 2px 6px;
+        top: 8px;
+        left: 8px;
     }
 
     .play-circle {
-        width: 44px;
-        height: 44px;
-        font-size: 12px;
+        width: 40px;
+        height: 40px;
+        font-size: 11px;
     }
 
     /* Benefits */
     .benefit-item {
-        padding: var(--sp-xl) 0;
+        padding: var(--sp-lg) 0;
         border-bottom: 1px solid var(--hairline);
     }
 
@@ -999,10 +1020,6 @@ img, video {
         padding-right: 0;
     }
 
-    .benefit-item .heading-lg {
-        font-size: 20px;
-    }
-
     /* Pricing */
     .pricing-row {
         grid-template-columns: 1fr;
@@ -1010,7 +1027,7 @@ img, video {
     }
 
     .price-item {
-        padding: var(--sp-xl) 0;
+        padding: var(--sp-lg) 0;
         border-bottom: 1px solid var(--hairline);
     }
 
@@ -1037,8 +1054,12 @@ img, video {
         padding: 48px 0;
     }
 
-    .cta-section .display-headline {
-        font-size: 36px;
+    .cta-section .display-sm {
+        font-size: 32px;
+    }
+
+    .cta-sub {
+        font-size: 14px;
     }
 
     .cta-section .pill-btn {
@@ -1048,15 +1069,17 @@ img, video {
     /* Footer */
     .footer-cols {
         grid-template-columns: 1fr 1fr;
-        gap: var(--sp-xl) var(--sp-lg);
+        gap: 24px 16px;
     }
 
     .footer-col h4 {
         font-size: 14px;
+        margin-bottom: 8px;
     }
 
     .footer-col a {
         font-size: 13px;
+        margin-bottom: 4px;
     }
 }
 
@@ -1066,19 +1089,23 @@ img, video {
     }
 
     .display-headline {
-        font-size: 36px;
+        font-size: 32px;
     }
 
     .display-sm {
-        font-size: 30px;
+        font-size: 28px;
     }
 
     .hero-images {
-        height: 360px;
+        height: 320px;
+    }
+
+    .heading-xl {
+        font-size: 20px;
     }
 
     .portfolio-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: 1fr 1fr;
     }
 
     .footer-cols {
