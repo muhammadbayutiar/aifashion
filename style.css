@@ -1009,47 +1009,58 @@ img, video {
     }
 
     /* Benefits */
+    .benefit-row {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--sp-sm);
+    }
+
     .benefit-item {
-        padding: var(--sp-lg) 0;
-        border-bottom: 1px solid var(--hairline);
-    }
-
-    .benefit-item:first-child {
-        padding-left: 0;
-    }
-
-    .benefit-item:last-child {
+        padding: var(--sp-md);
         border-bottom: none;
-        padding-right: 0;
+        background: var(--soft-cloud);
+    }
+
+    .benefit-item .heading-lg {
+        font-size: 16px;
+        margin-bottom: var(--sp-xs);
+    }
+
+    .benefit-item .body-md {
+        font-size: 12px;
     }
 
     /* Pricing */
     .pricing-row {
-        grid-template-columns: 1fr;
-        gap: 0;
+        grid-template-columns: 1fr 1fr;
+        gap: var(--sp-sm);
     }
 
     .price-item {
-        padding: var(--sp-lg) 0;
-        border-bottom: 1px solid var(--hairline);
+        padding: var(--sp-md);
+        border-bottom: none;
+        background: var(--soft-cloud);
     }
 
     .price-item:first-child {
-        padding-left: 0;
+        grid-column: 1 / -1;
     }
 
-    .price-item:last-child {
-        border-bottom: none;
-        padding-right: 0;
+    .price-item .heading-lg {
+        font-size: 16px;
     }
 
     .price-amount {
-        font-size: 28px;
+        font-size: 24px;
     }
 
     .price-item .pill-btn {
         width: 100%;
         text-align: center;
+    }
+
+    .price-list li {
+        font-size: 12px;
+        padding: var(--sp-xs) 0;
     }
 
     /* CTA */
@@ -1110,6 +1121,22 @@ img, video {
 
     .portfolio-grid {
         grid-template-columns: 1fr 1fr;
+    }
+
+    .benefit-row {
+        grid-template-columns: 1fr;
+    }
+
+    .benefit-item:first-child {
+        grid-column: 1;
+    }
+
+    .pricing-row {
+        grid-template-columns: 1fr;
+    }
+
+    .price-item:first-child {
+        grid-column: 1;
     }
 
     .footer-cols {
